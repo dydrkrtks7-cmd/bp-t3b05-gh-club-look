@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeonnam-shirts-note.cheongdam-shirts-zone.xyz/sitemap.xml
